@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: dataeng_pyspark_data_pipeline
+Version: 0.1.2
+Summary: Um pipeline de dados com PySpark estruturado com boas práticas de engenharia de software.
+Author-email: trab_final <rm359030@fiap.com.br>
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pyspark==4.0.0
+Provides-Extra: dev
+Requires-Dist: ruff==0.12.9; extra == "dev"
+Requires-Dist: black==25.1.0; extra == "dev"
+Requires-Dist: build==1.3.0; extra == "dev"
+
+[DATAENG] Trabalho Final de dados com PySpark
